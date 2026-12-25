@@ -1,0 +1,6 @@
+{
+  "name": "For Zehra — 25 January Birthday",
+  "description": "A bright, detailed interactive birthday celebration and heartfelt keepsake page made for Zehra on 25 January.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
